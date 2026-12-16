@@ -6,10 +6,10 @@
 
 <div align="center">
 
-[![KanCode](https://img.shields.io/badge/kancode.com.mx-0b0b0f?style=for-the-badge&logo=vercel&logoColor=white)](https://kancode.com.mx)
+[![KanCode](https://img.shields.io/badge/kancode.com.mx-0066ff?style=for-the-badge&logo=vercel&logoColor=white)](https://kancode.com.mx)
 [![FLOTAYA](https://img.shields.io/badge/flotaya.com.mx-0e7490?style=for-the-badge&logo=cloudflare&logoColor=white)](https://flotaya.com.mx)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafael-ferrusca-cetz/)
-[![Email](https://img.shields.io/badge/Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rafael.ferrusca.cv@hotmail.com)
+[![Email](https://img.shields.io/badge/Contact-18181b?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contacto@kancode.com.mx)
 
 </div>
 
@@ -17,28 +17,34 @@
 
 ### 💡 Executive Summary
 
-I am a **Computer Systems Engineering student** and **Founder of [KanCode](https://kancode.com.mx)**, building applied technology in **Mérida, Yucatán, México** that bridges cloud software, predictive AI, and physical hardware.
+I am a **Computer Systems Engineering student** and **Founder of [KanCode](https://kancode.com.mx)** in Mérida, Yucatán, México. I focus on building technology with verifiable execution — connecting cloud software, AI, and physical hardware.
 
-- **B2B & GovTech Solutions:** Architecting scalable web platforms, telemetry pipelines, and real-time monitoring systems.
-- **The Kan Ecosystem:**
-  - **[KanCode](https://kancode.com.mx)** — Matrix engineering & software studio (*full-stack platforms, edge APIs, embedded systems*).
-  - **KanStudio** — Active digital manufacturing & 3D printing unit.
-  - **KanLab** — R&D initiative for experimental hardware & AI prototypes.
+- **[KanCode](https://kancode.com.mx)** — Matrix engineering & software brand (*web platforms, edge APIs, IoT & applied systems*).
+- **[KanStudio](https://kancode.com.mx/studio)** — Active 3D digital manufacturing unit (*+5 local brands & projects delivering custom 3D & NFC products*).
 
 ---
 
-### 🚀 Flagship Initiatives & Impact
+### 🚀 Flagship Initiatives
 
-| Initiative | Impact & Engineering Scope | Stack |
+| Initiative | Scope & Traction | Stack |
 | :--- | :--- | :--- |
-| **[FLOTAYA](https://flotaya.com.mx)** | Hydrological monitoring & intelligence network for cenotes and aquifers in Yucatán using autonomous buoys, BLE sync, and predictive AI. **InnovaTecNM regional qualifier.** | `TypeScript` · `BLE` · `IoT` · `AI` |
-| **[KanCode Platform](https://kancode.com.mx)** | Full-stack digital ecosystem connecting edge-deployed APIs, modern web apps, and hardware workflows. | `Next.js` · `React` · `Cloudflare` |
-| **[Afterhours](https://github.com/Rafa09MID/afterhours-audio)** | Apple-inspired real-time spatial audio processor for Windows featuring dual-stream WASAPI routing and fractional drift compensation (ASRC). | `Python` · `SciPy` · `WebView2` |
+| **[FLOTAYA](https://flotaya.com.mx)** | Hydrological monitoring & intelligence network for cenotes and aquifers in Yucatán using autonomous buoys, BLE sync, and predictive AI. **InnovaTecNM Regional Qualifier.** | `TypeScript` · `BLE` · `IoT` · `AI` |
+| **[KanCode Ecosystem](https://kancode.com.mx)** | Full-stack digital platforms, business tools, and physical 3D/NFC manufacturing through **KanStudio**. | `Next.js` · `React` · `Cloudflare` |
+| **[Afterhours](https://github.com/Rafa09MID/afterhours-audio)** | Minimalist Apple-inspired Windows real-time spatial audio processor with dual-stream WASAPI routing and fractional drift compensation (ASRC). | `Python` · `SciPy` · `WebView2` |
 
-#### 🏆 Milestones
-- **InnovaTecNM** — Regional qualification with **FLOTAYA** (autonomous water intelligence).
-- **RoboRage (TecNM Campus Mérida)** — Official technical & logistics support for robotics and automation tournaments.
-- **Hackathons & Space Apps** — Rapid prototyping, cloud deployment, and cross-functional engineering leadership.
+---
+
+### 🏆 Verified Track Record
+
+| Year | Event / Competition | Result |
+| :--- | :--- | :--- |
+| **2026** | **Techstars Startup Weekend Mérida** *(54h MVP & market validation)* | 🥇 **1st Place** |
+| **2026** | **Hackathon AceptaBitcoin (2nd Ed.)** *(Web3 payment infrastructure)* | 🥇 **1st Place** |
+| **2026** | **InnovaTecNM (Local → Regional Phase)** *(FLOTAYA — Nacajuca, Tabasco)* | 🥇 **1st Place Local · Regional** |
+| **2026** | **Rally Latinoamericano de Innovación** *(Universidad Modelo Mérida)* | 🥈 **2nd Place** |
+| **2025** | **Hackathon Mérida Tech Week** *(Software architecture & validation)* | 🥈 **2nd Place** |
+| **2026** | **Laboratorio de Innovación de Mérida** *(Municipality of Mérida)* | ⚡ **Active Initiative** |
+| **2024–25** | **RoboRage (1st & 2nd Ed.)** & **NASA Space Apps Mérida** | 🛠️ **Official Tech Staff & Telemetry** |
 
 ---
 
@@ -68,5 +74,5 @@ I am a **Computer Systems Engineering student** and **Founder of [KanCode](https
 ---
 
 <div align="center">
-  <sub>Open to strategic partnerships, GovTech/B2B pilots, and ambitious engineering challenges · <a href="https://kancode.com.mx">kancode.com.mx</a></sub>
+  <sub>Open to strategic partnerships, GovTech/B2B pilots, and engineering collaborations · <a href="https://kancode.com.mx">kancode.com.mx</a> · <a href="mailto:contacto@kancode.com.mx">contacto@kancode.com.mx</a></sub>
 </div>

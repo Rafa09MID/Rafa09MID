@@ -1,33 +1,51 @@
 <svg width="840" height="210" viewBox="0 0 840 210" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <radialGradient id="topGlow" cx="50%" cy="0%" r="75%" fx="50%" fy="0%">
-      <stop offset="0%" stop-color="#0b2545" stop-opacity="0.72"/>
-      <stop offset="55%" stop-color="#05101f" stop-opacity="0.35"/>
+    <!-- Subtle moving deep-blue radial lights on pure black -->
+    <radialGradient id="blueOrb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0a3d7a" stop-opacity="0.62"/>
+      <stop offset="55%" stop-color="#051c38" stop-opacity="0.28"/>
       <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="centerGlow" cx="50%" cy="60%" r="55%">
-      <stop offset="0%" stop-color="#071e36" stop-opacity="0.55"/>
+    <radialGradient id="blueOrb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0066ff" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#03152b" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="kanStripes" width="5" height="10" patternUnits="userSpaceOnUse">
-      <rect x="0" y="0" width="3.2" height="10" fill="#ffffff"/>
-      <rect x="3.2" y="0" width="1.8" height="10" fill="#94b8e6" fill-opacity="0.28"/>
+
+    <!-- Fine vertical hairline stripes matching KANCODE hero typography -->
+    <pattern id="kanFineStripes" width="2.6" height="10" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="1.65" height="10" fill="#ffffff"/>
+      <rect x="1.65" y="0" width="0.95" height="10" fill="#93c5fd" fill-opacity="0.24"/>
     </pattern>
+
+    <clipPath id="clip">
+      <rect width="840" height="210" rx="12"/>
+    </clipPath>
   </defs>
 
-  <rect width="840" height="210" rx="12" fill="#000000"/>
-  <rect width="840" height="210" rx="12" fill="url(#topGlow)"/>
-  <rect width="840" height="210" rx="12" fill="url(#centerGlow)"/>
+  <g clip-path="url(#clip)">
+    <rect width="840" height="210" fill="#000000"/>
 
-  <!-- Eyebrow -->
-  <text x="420" y="54" text-anchor="middle" fill="#8b949e" font-family="'Bahnschrift', 'DIN Alternate', 'Arial Narrow', sans-serif" font-size="11" font-weight="600" letter-spacing="0.24em">INGENIERÍA Y PRODUCTO · MÉRIDA, MÉXICO</text>
+    <!-- Animated drifting blue light -->
+    <ellipse cx="420" cy="30" rx="340" ry="140" fill="url(#blueOrb1)">
+      <animate attributeName="cx" values="300;540;300" dur="14s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="20;55;20" dur="11s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="420" cy="140" rx="260" ry="110" fill="url(#blueOrb2)">
+      <animate attributeName="cx" values="520;320;520" dur="16s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="150;110;150" dur="13s" repeatCount="indefinite"/>
+    </ellipse>
 
-  <!-- Main Display Title -->
-  <text x="420" y="116" text-anchor="middle" fill="url(#kanStripes)" font-family="'Bahnschrift Condensed', 'Bahnschrift', 'DIN Condensed', 'Arial Narrow', sans-serif" font-size="52" font-weight="700" letter-spacing="0.08em">RAFAEL FERRUSCA</text>
+    <!-- Eyebrow -->
+    <text x="420" y="54" text-anchor="middle" fill="#8b949e" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="0.24em">ENGINEERING &amp; PRODUCT · MÉRIDA, MÉXICO</text>
 
-  <!-- Tagline -->
-  <text x="420" y="146" text-anchor="middle" fill="#ffffff" font-family="'Bahnschrift', 'Segoe UI', sans-serif" font-size="16" font-weight="700" letter-spacing="-0.01em">Founder @ KanCode · Solo créalo.</text>
+    <!-- Fine-striped Display Title -->
+    <text x="420" y="114" text-anchor="middle" fill="url(#kanFineStripes)" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="0.06em">RAFAEL FERRUSCA</text>
 
-  <!-- Subtle caption -->
-  <text x="420" y="170" text-anchor="middle" fill="#8b949e" font-family="'Bahnschrift', 'Segoe UI', sans-serif" font-size="12.5" font-weight="400">Software, proyectos tecnológicos y manufactura 3D desde Mérida.</text>
+    <!-- Tagline -->
+    <text x="420" y="145" text-anchor="middle" fill="#ffffff" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="-0.01em">Founder @ KanCode · Software, IoT &amp; 3D Manufacturing</text>
+
+    <!-- Subtle caption -->
+    <text x="420" y="169" text-anchor="middle" fill="#8b949e" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="400">Building FLOTAYA &amp; real-world technology from Mérida.</text>
+  </g>
 </svg>
