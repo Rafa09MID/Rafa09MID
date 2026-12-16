@@ -29,8 +29,8 @@ I am a **Computer Systems Engineering student** and **Founder of [KanCode](https
 | Initiative | Scope & Traction | Stack |
 | :--- | :--- | :--- |
 | **[FLOTAYA](https://flotaya.com.mx)** | Hydrological monitoring & intelligence network for cenotes and aquifers in Yucatán using autonomous buoys, BLE sync, and predictive AI. **InnovaTecNM Regional Qualifier.** | `TypeScript` · `BLE` · `IoT` · `AI` |
-| **[KanCode Ecosystem](https://kancode.com.mx)** | Full-stack digital platforms, business tools, and physical 3D/NFC manufacturing through **KanStudio**. | `Next.js` · `React` · `Cloudflare` |
-| **[Afterhours](https://github.com/Rafa09MID/afterhours-audio)** | Minimalist Apple-inspired Windows real-time spatial audio processor with dual-stream WASAPI routing and fractional drift compensation (ASRC). | `Python` · `SciPy` · `WebView2` |
+| **[KanCode](https://kancode.com.mx)** | Matrix engineering & software platform connecting full-stack web apps, edge APIs, and applied technology initiatives. | `Next.js` · `React` · `Cloudflare` |
+| **[KanStudio](https://kancode.com.mx/studio)** | Active 3D digital manufacturing unit delivering custom physical & NFC products for **+5 local brands & projects**. | `3D CAD` · `NFC` · `Production` |
 
 ---
 
