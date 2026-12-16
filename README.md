@@ -1,42 +1,48 @@
-<div align="left">
+<div align="center">
+  <img src="./assets/banner.svg" alt="Rafael Ferrusca — Founder @ KanCode" width="100%" />
+</div>
 
-# Rafael Ferrusca 👋
+<br/>
 
-**Computer Systems Engineering · Founder of [KanCode](https://kancode.com.mx)**  
-*Mérida, Yucatán, México*
-
-I engineer full-stack web platforms, real-time desktop/audio systems, and IoT hardware integrations that bridge software with the physical world.
+<div align="center">
 
 [![KanCode](https://img.shields.io/badge/kancode.com.mx-0b0b0f?style=for-the-badge&logo=vercel&logoColor=white)](https://kancode.com.mx)
 [![FLOTAYA](https://img.shields.io/badge/flotaya.com.mx-0e7490?style=for-the-badge&logo=cloudflare&logoColor=white)](https://flotaya.com.mx)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafael-ferrusca-cetz/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rafael.ferrusca.cv@hotmail.com)
+[![Email](https://img.shields.io/badge/Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rafael.ferrusca.cv@hotmail.com)
 
 </div>
 
 ---
 
-### 🎯 Core Focus
+### 💡 Executive Summary
 
-- **Full-Stack & Edge Cloud:** TypeScript, React, Next.js, and serverless APIs on Cloudflare Workers & D1.
-- **IoT, BLE & Applied Engineering:** Sensor networks, autonomous hardware telemetry, and predictive AI models.
-- **Real-Time & Systems Software:** Low-latency Windows audio DSP (`Python` / `SciPy` / `WASAPI`), C++, and Java.
+I am a **Computer Systems Engineering student** and **Founder of [KanCode](https://kancode.com.mx)**, building applied technology in **Mérida, Yucatán, México** that bridges cloud software, predictive AI, and physical hardware.
+
+- **B2B & GovTech Solutions:** Architecting scalable web platforms, telemetry pipelines, and real-time monitoring systems.
+- **The Kan Ecosystem:**
+  - **[KanCode](https://kancode.com.mx)** — Matrix engineering & software studio (*full-stack platforms, edge APIs, embedded systems*).
+  - **KanStudio** — Active digital manufacturing & 3D printing unit.
+  - **KanLab** — R&D initiative for experimental hardware & AI prototypes.
 
 ---
 
-### 🚀 Featured Projects
+### 🚀 Flagship Initiatives & Impact
 
-| Project | What it is | Stack |
+| Initiative | Impact & Engineering Scope | Stack |
 | :--- | :--- | :--- |
-| **[KanCode](https://kancode.com.mx)** | Engineering & software ecosystem uniting **KanCode** (full-stack & systems) and **KanStudio** (3D digital manufacturing). | `Next.js` · `React` · `Cloudflare` |
-| **[FLOTAYA](https://flotaya.com.mx)** | Hydrological monitoring & intelligence network for cenotes and aquifers in Yucatán using autonomous buoys, BLE sync, and predictive AI *(InnovaTecNM regional qualifier)*. | `TypeScript` · `BLE` · `IoT` · `AI` |
-| **[Afterhours](https://github.com/Rafa09MID/afterhours-audio)** | Minimalist Apple-inspired Windows real-time spatial audio processor (low-pass, stereo reverb, 8D, vinyl lo-fi, ASRC ring buffer). | `Python` · `NumPy` · `SciPy` · `WebView2` |
+| **[FLOTAYA](https://flotaya.com.mx)** | Hydrological monitoring & intelligence network for cenotes and aquifers in Yucatán using autonomous buoys, BLE sync, and predictive AI. **InnovaTecNM regional qualifier.** | `TypeScript` · `BLE` · `IoT` · `AI` |
+| **[KanCode Platform](https://kancode.com.mx)** | Full-stack digital ecosystem connecting edge-deployed APIs, modern web apps, and hardware workflows. | `Next.js` · `React` · `Cloudflare` |
+| **[Afterhours](https://github.com/Rafa09MID/afterhours-audio)** | Apple-inspired real-time spatial audio processor for Windows featuring dual-stream WASAPI routing and fractional drift compensation (ASRC). | `Python` · `SciPy` · `WebView2` |
 
-*Also active in robotics & hackathons, including technical support at **RoboRage** (TecNM Mérida) and **NASA Space Apps**.*
+#### 🏆 Milestones
+- **InnovaTecNM** — Regional qualification with **FLOTAYA** (autonomous water intelligence).
+- **RoboRage (TecNM Campus Mérida)** — Official technical & logistics support for robotics and automation tournaments.
+- **Hackathons & Space Apps** — Rapid prototyping, cloud deployment, and cross-functional engineering leadership.
 
 ---
 
-### 🛠️ Tech Stack
+### 🛠️ Core Stack
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -54,7 +60,13 @@ I engineer full-stack web platforms, real-time desktop/audio systems, and IoT ha
 
 ### 📊 GitHub Activity & Languages
 
-<div align="left">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rafa09MID&theme=dark&hide_border=true&ring=ff375f&fire=ff9f0a&currStreakLabel=ff375f" height="165" alt="GitHub Streak" />
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rafa09MID&theme=dark&hide_border=true&ring=38bdf8&fire=f43f5e&currStreakLabel=38bdf8" height="165" alt="GitHub Streak" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rafa09MID&theme=dark&hide_border=true&count_private=true&layout=compact" height="165" alt="Most Used Languages" />
+</div>
+
+---
+
+<div align="center">
+  <sub>Open to strategic partnerships, GovTech/B2B pilots, and ambitious engineering challenges · <a href="https://kancode.com.mx">kancode.com.mx</a></sub>
 </div>
