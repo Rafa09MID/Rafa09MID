@@ -1,21 +1,47 @@
-# 💫 About Me:
-👋 Introduction<br>Hi! I am a second-semester Systems Engineering student passionate about programming and technology. I am currently learning Java and refreshing my skills in Python and C++.<br><br>💻 Skills & Experience<br>I have basic knowledge of HTML and CSS, and some understanding of React. I participated in two hackathons where I learned Git, GitHub, deployment, and teamwork.<br><br>🚀 Projects<br>Kancode - Owner & Founder of the Kancode brand. Building my personal website hosted at kancode.pages.dev. Full-stack project with backend, frontend, and database using Cloudflare Pages, Workers, and D1 database.<br>🎓 Learning <br>I am learning at university. I want to share, learn, and improve my skills.<br>
+<div align="left">
 
+# Hey, I'm Rafael Ferrusca 👋
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/rafael-ferrusca-cetz/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rafael.ferrusca.cv@hotmail.com) 
+**Computer Systems Engineering student & Founder of [KanCode](https://kancode.com.mx)** — based in Mérida, Yucatán, México.  
+I build full-stack software, real-time systems, and IoT/hardware integrations that connect code with the physical world.
 
-# 💻 Tech Stack:
-![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Home Assistant](https://img.shields.io/badge/home%20assistant-%2341BDF5.svg?style=for-the-badge&logo=home-assistant&logoColor=white) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Rafa09MID&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Rafa09MID&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Rafa09MID&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+[![Website](https://img.shields.io/badge/kancode.com.mx-0b0b0f?style=for-the-badge&logo=vercel&logoColor=white)](https://kancode.com.mx)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafael-ferrusca-cetz/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rafael.ferrusca.cv@hotmail.com)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Rafa09MID&limit=5&theme=dark&combine_all_yearly_contributions=true)
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Rafa09MID&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### 🚀 What I'm Building
+
+- **[KanCode](https://kancode.com.mx)** — Engineering & software studio powering the Kan Ecosystem:
+  - **KanCode**: Full-stack web platforms, APIs, embedded systems, and applied engineering.
+  - **KanStudio**: Digital manufacturing & 3D printing operations.
+- **FLOTAYA** — Hydrological monitoring & intelligence network for cenotes and aquifers in Yucatán using autonomous buoys, BLE sync, and predictive AI (InnovaTecNM regional qualifier).
+- **[Afterhours](https://github.com/Rafa09MID/afterhours-audio)** — Minimalist Apple-inspired real-time spatial audio processor for Windows (low-pass, stereo reverb, 8D, vinyl lo-fi, ASRC ring buffer).
+- **Robotics & Hackathons** — Technical support & competition experience including *RoboRage* (TecNM Mérida) and NASA Space Apps / hackathons.
+
+---
+
+### 🛠️ Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=firebase&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+---
+
+### 📊 GitHub Stats
+
+<div align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=Rafa09MID&theme=dark&hide_border=true&include_all_commits=true&count_private=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rafa09MID&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="165" alt="Top Languages" />
+</div>
