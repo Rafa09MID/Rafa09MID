@@ -61,7 +61,7 @@ I am a **Computer Systems Engineering student** and **Founder of [KanCode](https
 ### 📊 GitHub Activity & Languages
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rafa09MID&theme=dark&hide_border=true&ring=38bdf8&fire=f43f5e&currStreakLabel=38bdf8" height="165" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rafa09MID&theme=dark&hide_border=true&ring=0066ff&fire=38bdf8&currStreakLabel=38bdf8" height="165" alt="GitHub Streak" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rafa09MID&theme=dark&hide_border=true&count_private=true&layout=compact" height="165" alt="Most Used Languages" />
 </div>
 

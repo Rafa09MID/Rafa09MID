@@ -1,64 +1,76 @@
-<svg width="840" height="210" viewBox="0 0 840 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="840" height="220" viewBox="0 0 840 220" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="840" y2="210" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#09090d"/>
-      <stop offset="55%" stop-color="#0e1017"/>
-      <stop offset="100%" stop-color="#090b10"/>
+    <!-- Pure KanCode deep void background -->
+    <linearGradient id="bg" x1="420" y1="0" x2="420" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#02060d"/>
+      <stop offset="45%" stop-color="#040812"/>
+      <stop offset="100%" stop-color="#020305"/>
     </linearGradient>
-    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(690 55) rotate(135) scale(260 180)">
-      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+
+    <!-- KanCode signature royal/cobalt radial halo -->
+    <radialGradient id="haloTop" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(420 20) rotate(90) scale(160 390)">
+      <stop offset="0%" stop-color="#0066ff" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#0a3a7a" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glowCoral" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(150 175) rotate(-25) scale(240 160)">
-      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.20"/>
-      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0"/>
+
+    <radialGradient id="haloCenter" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(420 130) rotate(90) scale(110 280)">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="waveGrad" x1="0" y1="0" x2="840" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.0"/>
-      <stop offset="28%" stop-color="#f43f5e" stop-opacity="0.55"/>
-      <stop offset="65%" stop-color="#38bdf8" stop-opacity="0.75"/>
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.0"/>
-    </linearGradient>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="1" fill="#ffffff" fill-opacity="0.06"/>
+
+    <!-- Vertical scanline stripe pattern matching KANCODE hero typography -->
+    <pattern id="kanStripes" width="5" height="10" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="3.1" height="10" fill="#ffffff"/>
+      <rect x="3.1" y="0" width="1.9" height="10" fill="#93c5fd" fill-opacity="0.22"/>
     </pattern>
+
+    <linearGradient id="lineGrad" x1="0" y1="0" x2="840" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0066ff" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#0066ff" stop-opacity="0.65"/>
+      <stop offset="70%" stop-color="#38bdf8" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+
     <clipPath id="clip">
-      <rect width="840" height="210" rx="18"/>
+      <rect width="840" height="220" rx="16"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#clip)">
-    <rect width="840" height="210" rx="18" fill="url(#bg)"/>
-    <rect width="840" height="210" fill="url(#grid)"/>
-    <rect width="840" height="210" fill="url(#glowCyan)"/>
-    <rect width="840" height="210" fill="url(#glowCoral)"/>
+    <rect width="840" height="220" rx="16" fill="url(#bg)"/>
+    <rect width="840" height="220" fill="url(#haloTop)"/>
+    <rect width="840" height="220" fill="url(#haloCenter)"/>
 
-    <!-- Subtle animated telemetry / acoustic wave -->
-    <path d="M0 168 Q 105 144, 210 168 T 420 168 T 630 168 T 840 168" stroke="url(#waveGrad)" stroke-width="1.6" fill="none">
-      <animate attributeName="d" dur="7s" repeatCount="indefinite" values="
-        M0 168 Q 105 144, 210 168 T 420 168 T 630 168 T 840 168;
-        M0 168 Q 105 188, 210 168 T 420 168 T 630 168 T 840 168;
-        M0 168 Q 105 144, 210 168 T 420 168 T 630 168 T 840 168" />
+    <!-- Subtle animated horizon / telemetry wave in KanCode blue -->
+    <path d="M0 182 Q 210 166, 420 182 T 840 182" stroke="url(#lineGrad)" stroke-width="1.3" fill="none">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite" values="
+        M0 182 Q 210 166, 420 182 T 840 182;
+        M0 182 Q 210 196, 420 182 T 840 182;
+        M0 182 Q 210 166, 420 182 T 840 182" />
     </path>
 
-    <!-- Status pill -->
-    <rect x="44" y="34" width="212" height="26" rx="13" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.12"/>
-    <circle cx="60" cy="47" r="4" fill="#30d158">
-      <animate attributeName="opacity" values="1;0.4;1" dur="2.6s" repeatCount="indefinite"/>
-    </circle>
-    <text x="72" y="51" fill="#e4e4e7" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.04em">BUILDING KANCODE &amp; FLOTAYA</text>
+    <!-- Eyebrow matching kancode.com.mx -->
+    <text x="420" y="48" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="600" letter-spacing="0.22em">INGENIERÍA Y PRODUCTO · MÉRIDA, MÉXICO</text>
 
-    <!-- Main Title -->
-    <text x="44" y="102" fill="#f8fafc" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.02em">Rafael Ferrusca</text>
+    <!-- Striped display title matching KANCODE hero -->
+    <text x="420" y="106" text-anchor="middle" fill="url(#kanStripes)" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="44" font-weight="800" letter-spacing="0.06em">RAFAEL FERRUSCA</text>
 
-    <!-- Subtitle -->
-    <text x="44" y="132" fill="#a1a1aa" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" font-weight="500">
-      Founder @ <tspan fill="#f4f4f5" font-weight="600">KanCode</tspan>  ·  Hydrological AI &amp; IoT  ·  Real-Time Systems
+    <!-- Tagline -->
+    <text x="420" y="138" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" font-weight="700">
+      Founder @ KanCode · Solo créalo.
     </text>
 
-    <!-- Right-side Ecosystem Badges -->
-    <text x="796" y="51" text-anchor="end" fill="#71717a" font-family="Consolas, ui-monospace, monospace" font-size="11.5">MÉRIDA, YUCATÁN · MX</text>
+    <!-- Secondary description -->
+    <text x="420" y="162" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="400">
+      Building FLOTAYA (Hydrological AI &amp; IoT) · Real-Time Systems · Digital Manufacturing
+    </text>
+
+    <!-- Subtle animated blue pulse dot -->
+    <circle cx="420" cy="196" r="3" fill="#0066ff">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
   </g>
 
-  <rect x="0.5" y="0.5" width="839" height="209" rx="17.5" stroke="#ffffff" stroke-opacity="0.11"/>
+  <rect x="0.5" y="0.5" width="839" height="219" rx="15.5" stroke="#38bdf8" stroke-opacity="0.16"/>
 </svg>
